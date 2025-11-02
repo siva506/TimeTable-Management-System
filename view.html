@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MITS — View Timetable</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="mits-logo.png" alt="MITS Logo" class="logo" />
+      <div>
+        <h1>Madanapalle Institute of Technology & Science</h1>
+        <p class="subtitle">Timetable Viewer</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="admin.html">Admin</a>
+    <a href="view.html" class="active">View</a>
+    <a href="all-timetables.html">All Timetables</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <div id="metaArea"></div>
+      <div id="timetableArea">Loading timetable...</div>
+
+      <div class="actions" style="margin-top:16px;">
+        <button id="printBtn" class="btn">🖨️ Print / Save as PDF</button>
+        <button id="downloadCsvBtn" class="btn">📥 Download CSV</button>
+        <button id="backBtn" class="btn">⬅️ Back to Admin</button>
+        <button id="viewAllBtn" class="btn">🔁 View All Timetables</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Madanapalle Institute of Technology & Science | Developed by Yedam Sivakumar (CSE - Networks)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

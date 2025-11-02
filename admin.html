@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MITS — Admin Timetable</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="mits-logo.png" alt="MITS Logo" class="logo" />
+      <div>
+        <h1>Madanapalle Institute of Technology & Science</h1>
+        <p class="subtitle">Admin Dashboard — Timetable Management (LocalStorage)</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="admin.html" class="active">Admin</a>
+    <a href="view.html">View Last Timetable</a>
+    <a href="all-timetables.html">All Timetables</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h2>Create Timetable (Submit will save & redirect to View)</h2>
+
+      <div class="row">
+        <div class="col">
+          <label>Department</label>
+          <select id="dept">
+            <option value="">--Select Department--</option>
+            <option>CSE</option><option>CSE-AIML</option><option>CSE-DS</option>
+            <option>ECE</option><option>EEE</option><option>MECH</option>
+            <option>CIVIL</option><option>MBA</option><option>MCA</option>
+          </select>
+        </div>
+        <div class="col">
+          <label>Year</label>
+          <select id="year"><option value="">--Select--</option><option>I</option><option>II</option><option>III</option><option>IV</option></select>
+        </div>
+        <div class="col">
+          <label>Semester</label>
+          <select id="semester"><option value="">--Select--</option><option>I</option><option>II</option></select>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="row">
+        <div class="col">
+          <label>Day</label>
+          <select id="day">
+            <option value="">--Day--</option>
+            <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+            <option>Thursday</option><option>Friday</option><option>Saturday</option>
+          </select>
+        </div>
+
+        <div class="col">
+          <label>Subject Name</label>
+          <input id="subjectName" type="text" placeholder="e.g. Database Management Systems" />
+        </div>
+
+        <div class="col">
+          <label>Subject Code</label>
+          <input id="subjectCode" type="text" placeholder="e.g. 23CSN108" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Faculty Name</label>
+          <input id="facultyName" type="text" placeholder="e.g. Dr. A. Kumar" />
+        </div>
+
+        <div class="col">
+          <label>Start Time</label>
+          <input id="startTime" type="time" />
+        </div>
+
+        <div class="col">
+          <label>End Time</label>
+          <input id="endTime" type="time" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-full">
+          <label>Room (optional)</label>
+          <input id="room" type="text" placeholder="e.g. Lab-1 / Room 208" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="addBtn" class="btn primary">➕ Add to Timetable</button>
+        <button id="saveBtn" class="btn success">✅ Submit Timetable</button>
+        <button id="clearBtn" class="btn danger">🗑️ Clear All</button>
+        <button id="exportCsvBtn" class="btn">📥 Export Preview CSV</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Preview — Entries</h3>
+      <div id="previewArea">No entries yet.</div>
+      <p class="note">You can edit a row by clicking Edit (it will populate the form). Submit saves the whole timetable as one saved item (no DB).</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Madanapalle Institute of Technology & Science | Developed by Yedam Sivakumar (CSE - Networks)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
